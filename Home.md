@@ -1,6 +1,6 @@
 Float-Ram is a cost-effective and manually operated soil press to create compressed earth blocks (CEB) for buildings construction. This is the official project documentation. 
 
 In this Wiki, you will find:
-* [user manual and machine description](User manual)
-* [step-by-step guide](Constuction) to build your own Float-Ram machine
+* [user manual and machine description](https://github.com/seromedises-PoliTo/Float-Ram-main/wiki/User-manual)
+* [step-by-step guide](https://github.com/seromedises-PoliTo/Float-Ram-main/wiki/Constuction) to build your own Float-Ram machine
 * design process details from requirements to experimental validation
