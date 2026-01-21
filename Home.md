@@ -2,5 +2,5 @@ Float-Ram is a cost-effective and manually operated soil press to create compres
 
 In this Wiki, you will find:
 * [user manual and machine description](User manual)
-* [step-by-step guide](Consrtuction) to build your own Float-Ram machine
+* [step-by-step guide](Constuction) to build your own Float-Ram machine
 * design process details from requirements to experimental validation
