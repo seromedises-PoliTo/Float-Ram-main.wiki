@@ -3,4 +3,4 @@ Float-Ram is a cost-effective and manually operated soil press to create compres
 In this Wiki, you will find:
 * [user manual and machine description](https://github.com/seromedises-PoliTo/Float-Ram-main/wiki/User-manual)
 * [step-by-step guide](https://github.com/seromedises-PoliTo/Float-Ram-main/wiki/Construction) to build your own Float-Ram machine
-* design process details from requirements to experimental validation
+* [design process details](https://github.com/seromedises-PoliTo/Float-Ram-main/wiki/Design-process) from requirements to experimental validation
