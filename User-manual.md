@@ -28,7 +28,7 @@ The main components of Float-Ram are:
 
 ![](https://github.com/seromedises-PoliTo/Float-Ram-main/blob/main/Wiki_images/FloatRam_MeteringBox.png)
 
-2. ## On-Site Setup and Preparation
+## 2. On-Site Setup and Preparation
 
 Proper machine deployment is important to ensure correct functioning and ensure brick uniformity. When shipped the system is partially disassembled and folded as shown in the figure below.
 
