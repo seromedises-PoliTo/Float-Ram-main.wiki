@@ -28,4 +28,16 @@ The main components of Float-Ram are:
 
 ![](https://github.com/seromedises-PoliTo/Float-Ram-main/blob/main/Wiki_images/FloatRam_MeteringBox.png)
 
+2. ## On-Site Setup and Preparation
+
+Proper machine deployment is important to ensure correct functioning and ensure brick uniformity. When shipped the system is partially disassembled and folded as shown in the figure below.
+
+![](https://github.com/seromedises-PoliTo/Float-Ram-main/blob/main/Wiki_images/FloatRam_FoldedPrototype.png.jpg)
+
+To set up the machine, the following steps should be followed:
+1. **Dosing Tray**: Insert the pivot pin into the frame housing and secure it with the provided screw.
+2. **Lever Extension:** Unfold the lever from its transport configuration and lock the joint using the designated bolt.
+3. **Lateral Support**: Deploy the lateral support foot and secure it with the ring pin.
+4. **Leveling and Stability**: The machine must rest horizontally on four points: the two main wheels, the lateral foot, and the frame main foot. Use wooden planks for leveling. It is important to notice that the wheels are designed for transport, not for absorbing the lateral forces generated during the expulsion of the brick. Therefore, it is important to make sure that the lateral foot is in contact with the ground during this operation and that the wheels are not loaded in this phase. 
+
 
