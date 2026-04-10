@@ -65,3 +65,47 @@ Manual press for brick block in raw earth called "Blocco Mattone"](https://youtu
 
 Half blocks are often required, so the machine includes two brackets. One bracket is used to create a female half block by placing it in the mold before filling it with the mixture. The portion inside the bracket will be removed, leaving the desired shape. The other bracket is used similarly to create a male half block.
 
+## 1.5 Soil Selection and Field Testing
+
+Engineering-grade bricks require specific soil properties. Perform these 12 field tests on-site:
+
+1. Visual: Identify sand vs. fine particles (>0.08mm).
+2. Smell: Must be free of organic/decaying matter.
+3. Touch: Rub soil between fingers. Sand feels rough; silt feels smooth but not sticky; clay feels greasy and plastic.
+4. Color: Evaluate only on dry soil. Grey = calcium carbonates; Yellow/Ochre = iron hydrates; Red/Dark Brown = iron oxides.
+5. Hand Wash: Clay leaves a "soapy" film that is difficult to wash off.
+6. Shine: A knife-cut through a damp soil ball will appear shiny if clay content is high.
+7. Sedimentation: Layering in a 24-hour water jar test (Sand/Limo/Argilla).
+8. Dry Strength: High-clay tablets are difficult to break between fingers when dry.
+9. Consistency: Roll a 2-3cm ball; if it cannot form a cylinder, clay is absent.
+10. Cohesion: Form a 12mm diameter ribbon and slide it off your palm.
+> * Length >20cm: Excess clay.
+> * Length 5–20cm: Ideal for adobe/CEB.
+> * Length <5cm: Insufficient clay.
+11. Ball Test (Humidity): Drop a 5cm ball from 1.10m.
+> * Ideal: Breaks into 4–5 large pieces.
+> * Too Wet: Stays compact or flattens.
+> * Too Dry: Crumbles into fine dust.
+12. Shrinkage: Measure linear contraction in a wooden test mould.
+
+## 1.6 Mixture Ratios and Stabilization
+
+The amount of sand to add to the soil depends on the percentage of sand naturally present in the soil.  The sand content should normally reach 50% of the total. The cement content by weight should normally be between 6% and 10%. Lower percentages result in less durable bricks, suitable for buildings of limited height, whereas a higher amount of cement produces very durable bricks, even in harsh weather conditions. The weight of a brick is approximately 6.5–7 kg.
+The amount of cement to be added is calculated before beginning to prepare the mixture, but it can also be verified afterward based on the number of bricks produced with a 50-kg bag of cement.
+
+| Number   of bricks obtained with a 50 kg bag of cement | Cement   Percentage (%) |
+| --- | --- |
+| 50 | 15.4 |
+| 60 | 12.8 |
+| 70 | 11.0 |
+| 80 | 9.6 |
+| 90 | 8.5 |
+| 100 | 7.7 |
+| 110 | 7.0 |
+| 120 | 6.4 |
+| 130 | 5.9 |
+
+
+
+
+
