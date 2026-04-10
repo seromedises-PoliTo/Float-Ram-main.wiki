@@ -93,7 +93,7 @@ Engineering-grade bricks require specific soil properties. Perform these 12 fiel
 The amount of sand to add to the soil depends on the percentage of sand naturally present in the soil.  The sand content should normally reach 50% of the total. The cement content by weight should normally be between 6% and 10%. Lower percentages result in less durable bricks, suitable for buildings of limited height, whereas a higher amount of cement produces very durable bricks, even in harsh weather conditions. The weight of a brick is approximately 6.5–7 kg.
 The amount of cement to be added is calculated before beginning to prepare the mixture, but it can also be verified afterward based on the number of bricks produced with a 50-kg bag of cement.
 
-| Number   of bricks obtained with a 50 kg bag of cement | Cement   Percentage (%) |
+| Number of bricks obtained with a 50 kg bag of cement | Cement   Percentage (%) |
 | --- | --- |
 | 50 | 15.4 |
 | 60 | 12.8 |
@@ -105,7 +105,67 @@ The amount of cement to be added is calculated before beginning to prepare the m
 | 120 | 6.4 |
 | 130 | 5.9 |
 
+## 1.7 Curing and Post-Production Treatment
+
+* Day 1: Rest bricks on a perfectly flat surface. Water lightly 1–2 times. Protect from direct sun and wind.
+* Day 2–7: Stack in 2–3 rows. Keep bricks constantly moist through regular spraying.
+* Maturation: Full structural strength is reached at 28 days. Bricks may be used for non-load-bearing applications after 15–21 days if necessary.
+
+## 1.8 Safety and Preventative Maintenance
+
+**Safety disclaimer:** The machine is designed to prevent the operators from experiencing dangerous situations during critical phases such as the compression of the brick. In fact, the floating mold is designed with tight clearance to prevent anyone from being caught within the mold and the ceiling of the mold. Moreover, the operator must use both hands on the lever, far away from the mold itself. Nevertheless, the machine has moving parts therefore it must be used with caution. 
+
+**Operational Force Limits:**
+****Upper Limit: Lever force must never exceed 300 N. This input generates 80kN of compression force. Exceeding this will cause permanent structural deformation of the cams or the frame. If the stroke is too hard, abort the brick and reduce the fill volume.
+* Lower Limit: If the stroke completes with less than 100 N, the brick will lack the density required for structural use. Abort the brick and increase the fill volume.
+
+**Maintenance Protocols:**
+Maintenance is minimal. The machine should be kept clean, especially at the end of each working day. Important parts like the column and areas where soil may accumulate should be cleaned carefully. The internal part of the mold should be brushed and lightly oiled. Any type of oil, including waste oil, is suitable. 
+
+If any residue remains stuck in the mold, it must be removed before producing the next block. Other components such as bushings, rollers, bearings, and cams require no maintenance.
+
+## 1.9 Testing the bricks on site
+
+To ensure the quality of the bricks produced, it is recommended to subject a few bricks from each batch to a breaking strength test using the machine provided. A portable device can be used to test the strength of the blocks after they have hardened for 15 to 20 days. This is the time needed for the cement to fully set. Each day, newly produced blocks can be marked with the production date and batch number.
+
+![](https://github.com/seromedises-PoliTo/Float-Ram-main/blob/main/Wiki_images/TestingApparatus.png)
+
+After the hardening period, the blocks can be tested. The test measures bending resistance, which can be used to estimate compressive strength through empirical formulas.
+
+To perform the test, the block is placed upside down between supports, and force is applied at the center. The device must be properly adjusted so that the force is applied evenly. A dynamometer is used to measure the force, which is multiplied by ten due to the lever system.
+
+The force is increased until the block breaks, and the maximum value is recorded. Good values range from 10 to 12 kg or higher. Very strong blocks may reach 25 kg without breaking. In that case, testing should stop to avoid damaging the equipment.
+
+At the moment of failure, check the load value P on the dynamometer and refer to the following table. F indicates the breaking force applied to the brick in Newtons; σ_C is the compressive strength; H_0 is the height of the wall that can be built, taking into account a safety factor of 8.
 
 
+| P, N | F, N | MPa | m |
+| --- | -- | -- | -- |
+| 0 | 160 | 0,27 | 2,0 |
+| 1 | 258 | 0,44 | 3,2 |
+| 2 | 356 | 0,61 | 4,5 |
+| 3 | 454 | 0,78 | 5,7 |
+| 4 | 552 | 0,94 | 6,9 |
+| 5 | 650 | 1,11 | 8,2 |
+| 6 | 748 | 1,28 | 9,4 |
+| 7 | 846 | 1,45 | 10,6 |
+| 8 | 944 | 1,61 | 11,9 |
+| 9 | 1042 | 1,78 | 13,1 |
+| 10 | 1140 | 1,95 | 14,3 |
+| 11 | 1238 | 2,12 | 15,6 |
+| 12 | 1336 | 2,28 | 16,8 |
+| 13 | 1434 | 2,45 | 18,0 |
+| 14 | 1532 | 2,62 | 19,3 |
+| 15 | 1630 | 2,79 | 20,5 |
+| 16 | 1728 | 2,95 | 21,7 |
+| 17 | 1826 | 3,12 | 23,0 |
+| 18 | 1924 | 3,29 | 24,2 |
+| 19 | 2022 | 3,46 | 25,4 |
+| 20 | 2120 | 3,62 | 26,6 |
+| 21 | 2218 | 3,79 | 27,9 |
+| 22 | 2316 | 3,96 | 29,1 |
+| 23 | 2414 | 4,13 | 30,3 |
+| 24 | 2512 | 4,29 | 31,6 |
+| 25 | 2610 | 4,46 | 32,8 |
 
-
+![](https://github.com/seromedises-PoliTo/Float-Ram-main/blob/main/Wiki_images/TestingApparatus_CAD.png)
