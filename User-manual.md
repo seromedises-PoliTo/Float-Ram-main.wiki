@@ -50,4 +50,18 @@ The “Blocco Mattone” was originally designed by Professor Roberto Mattone, a
 
 To produce these blocks, perfectly dry soil is required. The soil must be sieved to remove organic material, roots, stones, gravel, and similar impurities. A small amount of cement, typically between 6% and 12%, is mixed with the earth. Water is then added gradually until the mixture reaches the optimal consistency. The mixture is then compressed using a machine.
 
+## 1.4 Brick Production Procedure
+
+Maximum efficiency is achieved through a 5-person "assembly line" logic. Three team members prepare the mixture while two operate the press; this ensures a continuous workflow. The brick procedure follows five main steps:
+
+1. **Filling**: While in the ejection configuration, fill in the dosing tray and rotate the dosing tray rapidly to dump the mixture into the mold.
+2. **Manual Leveling**: Use your hands to compact the mixture firmly into the four corners of the mold. Level the top surface to ensure even pressure distribution.
+3. **Compression**: Rotate the lever around the central column to move from the ejection configuration to the compression configuration. Make sure that the compression cam is properly in contact with the compression roller fixed to the frame. Then, lower the lever to its full stroke. During this operation the operator should not apply more than 300 N to the end of the lever (300 N is the force needed to lift a 30 kg weight). A critical aspect is the correct amount of soil used for each block. If too little soil is used, the lever will move too easily (forces lower than 100 N), and the block will not be properly compressed, even though it may have the correct height. Such a block is unusable and must be discarded. If too much soil is used, it will be very difficult to push the lever arm down. Forcing it by applying excessive effort can damage the machine. In such cases, it is better to stop, eject the block, and discard it. To get a sense of this force, you can practice by pushing on a weighing scale.
+4. **Ejection**: Raise the lever and rotate back to the starting position, the ejection configuration. Make sure that the expulsion cam is properly in contact with the roller fixed to the frame. Then, lower the lever fully to extract the brick.
+5. **Handling**: Lift the brick by the base. CEBs are fragile before curing; avoid any contact with the edges to prevent crumbling.
+
+These steps are also explained in the video tutorial by Studio Ing. Matteo Astegiano called [
+Manual press for brick block in raw earth called "Blocco Mattone"](https://youtu.be/PKB869OW57I?si=gBgsj77_w9EqLJOu). The video is available in [English](https://youtu.be/PKB869OW57I?si=gBgsj77_w9EqLJOu), [Italian](https://www.youtube.com/watch?v=wzzpoHCKiiE) and [French](https://www.youtube.com/watch?v=JhLaGt29zfQ). 
+
+Half blocks are often required, so the machine includes two brackets. One bracket is used to create a female half block by placing it in the mold before filling it with the mixture. The portion inside the bracket will be removed, leaving the desired shape. The other bracket is used similarly to create a male half block.
 
