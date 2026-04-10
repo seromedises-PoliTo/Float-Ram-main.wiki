@@ -1,4 +1,4 @@
-## 1. System Components and Hardware Overview
+## 1.1 System Components and Hardware Overview
 The Float-Ram is a manual press designed to produce stabilized compressed earth blocks (CEBs). The machine is designed to be cost-effective, easy to use, and easy to transport. It weighs around 240 kg, and it is shipped as a box of 800x900x1250 mm. It can achieve compression forces of about 80 kN by applying maximum 300 N of force on the handle thanks to the transmission ration achieved using the cam-follower transmission system. The machine produces Lego-type brick, called “Blocco Mattone”, from his inventor Prof. Roberto Mattone. The machine to produce “Blocco Mattone” was completely redesigned with the collaboration of Professors Quaglia, Franco and Ferraresi from the Politecnico di Torino, along with senior engineer Matteo Astegiano.
 
 ![](https://github.com/seromedises-PoliTo/Float-Ram-main/blob/main/Wiki_images/FloatRam_CAD%26Prototype.png)
@@ -28,7 +28,7 @@ The main components of Float-Ram are:
 
 ![](https://github.com/seromedises-PoliTo/Float-Ram-main/blob/main/Wiki_images/FloatRam_MeteringBox.png)
 
-## 2. On-Site Setup and Preparation
+## 1.2 On-Site Setup and Preparation
 
 Proper machine deployment is important to ensure correct functioning and ensure brick uniformity. When shipped the system is partially disassembled and folded as shown in the figure below.
 
@@ -39,5 +39,15 @@ To set up the machine, the following steps should be followed:
 2. **Lever Extension:** Unfold the lever from its transport configuration and lock the joint using the designated bolt.
 3. **Lateral Support**: Deploy the lateral support foot and secure it with the ring pin.
 4. **Leveling and Stability**: The machine must rest horizontally on four points: the two main wheels, the lateral foot, and the frame main foot. Use wooden planks for leveling. It is important to notice that the wheels are designed for transport, not for absorbing the lateral forces generated during the expulsion of the brick. Therefore, it is important to make sure that the lateral foot is in contact with the ground during this operation and that the wheels are not loaded in this phase. 
+
+## 1.3 About Blocco Mattone
+
+The machine produces Lego-type brick, called “Blocco Mattone”, from his inventor Prof. Roberto Mattone. The block is made from raw earth and a small quantity of concrete which makes it more resistant to mechanical stress to harsh weather conditions and more long lasting. The brick overall dimensions are 140x280x95 mm. The block has two interlocks in the upper part and two hollows in the bottom part, and a male and female interlocks on the sides (about 1/3 of the width). These interconnecting geometries help position the blocks in a precise manner, making it easier to build walls, corners, pillars, and other elements of a building. To construct a building with these blocks, a dedicated project is required. The building dimensions must be calculated so that they are multiples of the block size. More information can be found in the document “LibrettoBloccoMattone.pdf”.
+
+![](https://github.com/seromedises-PoliTo/Float-Ram-main/blob/main/Wiki_images/BloccoMattone.png)
+
+The “Blocco Mattone” was originally designed by Professor Roberto Mattone, a professor of architecture at the Politecnico di Torino, who passed away prematurely. Professor Gloria Pazero, his wife, decided to continue the development of the block. She has carried out this project mainly in developing countries, where the “Blocco Mattone” represents an easy and affordable construction method. Moreover, its use helps reduce the environmental impact of construction by avoiding deforestation associated with traditional brick production.
+
+To produce these blocks, perfectly dry soil is required. The soil must be sieved to remove organic material, roots, stones, gravel, and similar impurities. A small amount of cement, typically between 6% and 12%, is mixed with the earth. Water is then added gradually until the mixture reaches the optimal consistency. The mixture is then compressed using a machine.
 
 
