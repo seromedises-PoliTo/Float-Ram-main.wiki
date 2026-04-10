@@ -136,10 +136,10 @@ To perform the test, the block is placed upside down between supports, and force
 
 The force is increased until the block breaks, and the maximum value is recorded. Good values range from 10 to 12 kg or higher. Very strong blocks may reach 25 kg without breaking. In that case, testing should stop to avoid damaging the equipment.
 
-At the moment of failure, check the load value P on the dynamometer and refer to the following table. F indicates the breaking force applied to the brick in Newtons; σ_C is the compressive strength; H_0 is the height of the wall that can be built, taking into account a safety factor of 8.
+At the moment of failure, check the load value $P$ on the dynamometer and refer to the following table. $F$ indicates the breaking force applied to the brick in Newtons; $σ_C$ is the compressive strength; $H_0$ is the height of the wall that can be built, taking into account a safety factor ($SF$) of 8 .
 
 
-| P, N | F, N | MPa | m |
+| Dynamometer force reading $P$, N | Force applied to the brick $F$, N | Compressive strength $σ_C$, MPa | Maximum wall height ($SF = 8$) $H_0$, m |
 | --- | -- | -- | -- |
 | 0 | 160 | 0,27 | 2,0 |
 | 1 | 258 | 0,44 | 3,2 |
