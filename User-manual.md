@@ -4,7 +4,7 @@ The Float-Ram is a manual press designed to produce stabilized compressed earth 
 ![](https://github.com/seromedises-PoliTo/Float-Ram-main/blob/main/Wiki_images/FloatRam_CAD%26Prototype.png)
 
 The main components of Float-Ram are:
-* **Frame ** (CAD file: _Assembly_2nd_Frame.SLDASM_): base of the press machine, it is made of structural carpentry steel profiles and plates welded together. It has two wheels for easy transportation, attachments holes for the other subsystem and two rollers (red in the Figure) for the cam-transmissions for the expulsion and compression phases.
+* **Frame** (CAD file: _Assembly_2nd_Frame.SLDASM_): base of the press machine, it is made of structural carpentry steel profiles and plates welded together. It has two wheels for easy transportation, attachments holes for the other subsystem and two rollers (red in the Figure) for the cam-transmissions for the expulsion and compression phases.
 
 ![](https://github.com/seromedises-PoliTo/Float-Ram-main/blob/main/Wiki_images/FloatRam_Frame.png)
 
