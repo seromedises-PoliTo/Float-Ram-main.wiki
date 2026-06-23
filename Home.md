@@ -13,4 +13,4 @@ In this page, you will find an overview of the project, while for the details ha
 > ### 1.7 [Curing process](https://github.com/seromedises-PoliTo/Float-Ram-main/wiki/User-manual#17-curing-and-post-production-treatment)
 > ### 1.8 [Safety and maintenance](https://github.com/seromedises-PoliTo/Float-Ram-main/wiki/User-manual#18-safety-and-preventative-maintenance)
 > ### 1.9 [Testing the bricks](https://github.com/seromedises-PoliTo/Float-Ram-main/wiki/User-manual#19-testing-the-bricks-on-site)
-## 2. [Build your own Float-Ram](https://github.com/seromedises-PoliTo/Float-Ram-main/wiki/How-to-build-your-own-Float%E2%80%90Ram) to build your own Float-Ram machine
+## 2. [Build your own Float-Ram](https://github.com/seromedises-PoliTo/Float-Ram-main/wiki/How-to-build-your-own-Float%E2%80%90Ram)
