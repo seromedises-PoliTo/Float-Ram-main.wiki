@@ -11,4 +11,3 @@
 > ### 1.8 [Safety and maintenance](https://github.com/seromedises-PoliTo/Float-Ram-main/wiki/User-manual#18-safety-and-preventative-maintenance)
 > ### 1.9 [Testing the bricks](https://github.com/seromedises-PoliTo/Float-Ram-main/wiki/User-manual#19-testing-the-bricks-on-site)
 ## 2. [Build your own Float-Ram](https://github.com/seromedises-PoliTo/Float-Ram-main/wiki/How-to-build-your-own-Float%E2%80%90Ram)
-## 3. [About the design process](https://github.com/seromedises-PoliTo/Float-Ram-main/wiki/Design-process)
