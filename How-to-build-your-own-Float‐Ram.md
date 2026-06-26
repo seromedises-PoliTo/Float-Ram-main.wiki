@@ -4,7 +4,7 @@ Float-Ram is designed using commercial components and custom-made parts; please 
 
 The assembly procedure is presented in the following part of this section.
 
-**Frame assembly:**
+## Frame assembly:
 * weld the "_WheelAxis_" inside the circular tubes of the "_FrameLowerHorizontalProfile_";
 * weld the four pieces "_FrameLowerHorizontalProfile_", "_FrameUpperHorizontalProfile_", "_FrameVerticalBackProfile_", and "_FrameVerticalFrontProfile_" to obtain the portal frame. If possible, the final diameter of the holes for the main shaft should be rimmed after welding to ensure alignment. If it is not possible, please construct a welding jig to align the four pieces before welding;
 * insert the "_PressRollerShaft_" in the SKF NUTR 4090 roller and install it in the "_PressRollerSupport_". Secure the shaft with a cotter pin. Secure the obtained assembly in the portal frame using two M14x200 screws and two M14 nuts;
