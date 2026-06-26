@@ -4,7 +4,7 @@ Float-Ram is designed using commercial components and custom-made parts; please 
 
 The assembly procedure is presented in the following part of this section.
 
-**Float-Ram frame assembly:**
+**Frame assembly:**
 * weld the "_WheelAxis_" inside the circular tubes of the "_FrameLowerHorizontalProfile_";
 * weld the four pieces "_FrameLowerHorizontalProfile_", "_FrameUpperHorizontalProfile_", "_FrameVerticalBackProfile_", and "_FrameVerticalFrontProfile_" to obtain the portal frame. If possible, the final diameter of the holes for the main shaft should be rimmed after welding to ensure alignment. If it is not possible, please construct a welding jig to align the four pieces before welding;
 * insert the "_PressRollerShaft_" in the SKF NUTR 4090 roller and install it in the "_PressRollerSupport_". Secure the shaft with a cotter pin. Secure the obtained assembly in the portal frame using two M14x200 screws and two M14 nuts;
@@ -15,18 +15,22 @@ The assembly procedure is presented in the following part of this section.
 * install the mold ceiling "_MoldUpperPlate_" to the frame using four M12x180 screws and washers. The holes in the frame are oversized to enable the tuning of the mold ceiling position;
 * ...
 
-**Float-Ram cam-follower mechanism assembly:**
+**Cam-follower mechanism assembly:**
 * install the "_PressCam_" and the "_ExpulsionCam_" to the "_CamFollowerMechHolder_" using three M12x70 srews. If needed, use the 8mm dimeter hole with a parallel pin to align the components;
 * ...
 
-**Float-Ram shaft assembly:**
+**Shaft assembly:**
 * ...
 * ...
 
-**Float-Ram floating mold assembly:**
+**Floating mold assembly:**
 * ...
 * ...
 
-**Float-Ram metering box assembly:**
+**Metering box assembly:**
+* ...
+* ...
+
+**Final assembly:**
 * ...
 * ...
